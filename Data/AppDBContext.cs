@@ -7,6 +7,6 @@ namespace myAPP.Data {
     
         public AppDBContext(DbContextOptions options) : base(options) { }
 
-        public DbSet<Personagem> myApp { get; set; }
+        public DbSet<Personagem> personagem { get; set; }
     }
 }
